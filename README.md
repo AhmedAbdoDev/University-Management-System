@@ -57,7 +57,6 @@ Each option triggers real-time actions like creating users, enrolling students, 
 ## 🧱 Project Structure
 
 ```
-
 📦 University-Management-System/src
 ┣ 📜 Main.java
 ┣ 📜 University.java
@@ -67,7 +66,6 @@ Each option triggers real-time actions like creating users, enrolling students, 
 ┣ 📜 Course.java
 ┣ 📜 Gradable.java
 ┣ 📜 Reportable.java
-
 ````
 
 ---
@@ -98,11 +96,9 @@ Each option triggers real-time actions like creating users, enrolling students, 
    ```bash
    git clone https://github.com/AhmedAbdoDev/University-Management-System.git
    ```
-
 2. Open the project in **IntelliJ IDEA** or **Eclipse**.
 3. Compile and run `Main.java`.
 4. Use the console menu to interact with the system.
-
 ---
 
 ## 🌟 Future Improvements
